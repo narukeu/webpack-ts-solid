@@ -1,0 +1,51 @@
+{
+  "name": "webpack-ts-solid",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "clear": "rimraf dist",
+    "dev": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "build:dev": "webpack --mode development",
+    "format": "prettier --write .",
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "description": "",
+  "browserslist": [
+    "> 1%",
+    "last 2 versions"
+  ],
+  "devDependencies": {
+    "@babel/cli": "^7.28.6",
+    "@babel/core": "^7.29.0",
+    "@babel/plugin-transform-runtime": "^7.29.0",
+    "@babel/preset-env": "^7.29.0",
+    "@babel/preset-typescript": "^7.28.5",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^25.3.5",
+    "babel-loader": "^10.1.0",
+    "babel-preset-solid": "^1.9.10",
+    "css-loader": "^7.1.4",
+    "dotenv": "^17.3.1",
+    "dotenv-loader": "^2.0.1",
+    "eslint": "^10.0.3",
+    "globals": "^17.4.0",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.6",
+    "prettier": "^3.8.1",
+    "rimraf": "^6.1.3",
+    "solid-refresh": "^0.7.8",
+    "style-loader": "^4.0.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.56.1",
+    "webpack": "^5.105.4",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.3"
+  },
+  "dependencies": {
+    "@babel/runtime": "^7.28.6",
+    "solid-js": "^1.9.11"
+  }
+}

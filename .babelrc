@@ -1,0 +1,15 @@
+{
+  "presets": [
+    ["@babel/preset-env"],
+    ["babel-preset-solid"],
+    ["@babel/preset-typescript", { "onlyRemoveTypeImports": true }]
+  ],
+  "plugins": [
+    "@babel/plugin-transform-runtime"
+  ],
+  "env": {
+    "development": {
+      "plugins": [["solid-refresh/babel", { "bundler": "webpack5" }]]
+    }
+  }
+}
